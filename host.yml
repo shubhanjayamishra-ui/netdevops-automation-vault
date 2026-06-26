@@ -1,0 +1,8 @@
+Site_Switch_01:
+  hostname: 192.168.1.50   # Temporary staging/ZTP IP of the switch
+  groups:
+    - juniper_ex
+  data:
+    mgmt_ip: 10.50.10.5/24  # Production management IP target
+    gateway: 10.50.10.1
+    uplink_port: ge-0/0/23  # The Port 23 uplink topology connection

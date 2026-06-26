@@ -1,0 +1,8 @@
+juniper_ex:
+  platform: juniper
+  username: admin
+  password: admin_password
+  connection_options:
+    netmiko:
+      extras:
+        secret: enable_secret
